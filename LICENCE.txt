@@ -1,0 +1,16 @@
+HALI & Luna Lite Demo 1.0
+© 2026 Franks Games. All rights reserved.
+
+Franks Games grants you permission to install and run this free demonstration
+version for personal, non-commercial use. You may keep a personal backup.
+
+Restrictions on reverse engineering and redistribution
+Unless applicable law permits it, you may not reverse engineer, decompile,
+disassemble, extract or reuse the models, textures, animations or code, modify the demo, remove
+ownership notices, rebrand, sell or redistribute it without written permission.
+Please share the official itch.io page instead of uploading a copy.
+
+Third-party components remain subject to their respective licences.
+See the notices included with this download.
+
+
